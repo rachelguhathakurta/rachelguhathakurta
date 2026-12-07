@@ -1,6 +1,6 @@
 # Hi, I'm Rachel Guhathakurta
 
-M&T sophomore ([Wharton + Penn Engineering](https://linkedin.com/in/rachelguhathakurta)).
+M&T Junior ([Wharton + Penn Engineering](https://linkedin.com/in/rachelguhathakurta)).
 
 ## What I’m into
 - AI-enabled automation for robotics/ops (inspired by Burro.AI)
